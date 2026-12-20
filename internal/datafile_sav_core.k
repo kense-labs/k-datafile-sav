@@ -1,4 +1,4 @@
-namespace core;
+namespace datafile_sav_core;
 
 import std;
 

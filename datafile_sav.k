@@ -1,7 +1,7 @@
 namespace datafile_sav;
 
 import std;
-import .internal.core;
+import .internal.datafile_sav_core;
 
 struct SavHeader {
     ok:          bool = false,
@@ -19,7 +19,7 @@ fn sav_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn read_cases(magic: const u8[:], nvars: i64, ncases: i64, comp: i64) -> SavHeader {
-    if !core::is_sav_magic(magic) {
+    if !datafile_sav_core::is_sav_magic(magic) {
         return SavHeader { ok: false, rc: 1, .. };
     }
     if comp < 0 || comp > 2 {
