@@ -1,6 +1,6 @@
 # k-datafile-sav
 
-K1931 · 统计调查数据 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1931 · 统计调查数据 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 SPSS (.sav) 统计调查系统文件头解析，校验 "$FL2"/"$FL3" 记录魔数、压缩标志 (0/1/2) 与合法个案/变量数。
 
@@ -11,7 +11,7 @@ SPSS (.sav) 统计调查系统文件头解析，校验 "$FL2"/"$FL3" 记录魔�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import datafile_sav;`：
 
 ```sh
-k add kense-labs/k-datafile-sav --version "^0.1.0"
+k add kense-labs/k-datafile-sav --version "^0.1.1"
 k lock
 k audit
 ```
