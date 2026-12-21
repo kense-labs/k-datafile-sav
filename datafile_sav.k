@@ -11,14 +11,14 @@ struct SavHeader {
     compression: i64  = 0,
 }
 
-fn sav_diagnostic(rc: i64) -> const u8[:] {
+inline fn sav_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_spss_sav_magic"; }
     if rc == 2 { return "unsupported_sav_compression"; }
     return "invalid_variable_or_case_count";
 }
 
-fn read_cases(magic: const u8[:], nvars: i64, ncases: i64, comp: i64) -> SavHeader {
+inline fn read_cases(magic: const u8[:], nvars: i64, ncases: i64, comp: i64) -> SavHeader {
     if !datafile_sav_core::is_sav_magic(magic) {
         return SavHeader { ok: false, rc: 1, .. };
     }
